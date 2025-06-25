@@ -1,0 +1,255 @@
+@page "/intervals"
+@rendermode InteractiveServer
+@using IntervalTreeVisualizer.Models
+@using IntervalTreeVisualizer.Services
+@using IntervalTreeVisualizer.Components
+@implements IDisposable
+@inject IntervalTreeService TreeService
+
+<PageTitle>Interval Tree Visualizer</PageTitle>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <h1 class="mb-4">
+                <i class="fas fa-tree"></i> Interval Tree Visualizer
+            </h1>
+            <p class="lead">
+                Watch how an interval tree updates as new intervals are added. The tree automatically balances itself using AVL rotations.
+            </p>
+        </div>
+    </div>
+
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5><i class="fas fa-cogs"></i> Controls</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <div class="input-group">
+                                <span class="input-group-text">Start</span>
+                                <input type="number" class="form-control" @bind="newStart" min="0" max="100" />
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="input-group">
+                                <span class="input-group-text">End</span>
+                                <input type="number" class="form-control" @bind="newEnd" min="0" max="100" />
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <button class="btn btn-primary" @onclick="AddInterval">
+                                <i class="fas fa-plus"></i> Add Interval
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="row g-3 mt-2">
+                        <div class="col-md-3">
+                            <button class="btn btn-success" @onclick="StartAutoAdd" disabled="@isAutoAdding">
+                                <i class="fas fa-play"></i> Start Auto-Add
+                            </button>
+                        </div>
+                        <div class="col-md-3">
+                            <button class="btn btn-warning" @onclick="StopAutoAdd" disabled="@(!isAutoAdding)">
+                                <i class="fas fa-pause"></i> Stop Auto-Add
+                            </button>
+                        </div>
+                        <div class="col-md-3">
+                            <button class="btn btn-danger" @onclick="ClearTree">
+                                <i class="fas fa-trash"></i> Clear Tree
+                            </button>
+                        </div>
+                        <div class="col-md-3">
+                            <button class="btn btn-info" @onclick="SearchOverlapping">
+                                <i class="fas fa-search"></i> Search Overlapping
+                            </button>
+                        </div>
+                    </div>
+
+                    @if (isSearching)
+                    {
+                        <div class="row g-3 mt-2">
+                            <div class="col-md-4">
+                                <div class="input-group">
+                                    <span class="input-group-text">Search Start</span>
+                                    <input type="number" class="form-control" @bind="searchStart" min="0" max="100" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="input-group">
+                                    <span class="input-group-text">Search End</span>
+                                    <input type="number" class="form-control" @bind="searchEnd" min="0" max="100" />
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <button class="btn btn-outline-secondary" @onclick="CancelSearch">
+                                    <i class="fas fa-times"></i> Cancel Search
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5><i class="fas fa-project-diagram"></i> Tree Structure</h5>
+                </div>
+                <div class="card-body">
+                    <TreeVisualization TreeService="TreeService" Width="1000" Height="500" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5><i class="fas fa-chart-gantt"></i> Timeline View</h5>
+                </div>
+                <div class="card-body">
+                    <TimelineVisualization TreeService="TreeService" SearchInterval="currentSearchInterval" Width="1000" Height="350" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (overlappingIntervals.Any())
+    {
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h5><i class="fas fa-search"></i> Search Results</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="alert alert-info">
+                            <strong>Found @overlappingIntervals.Count overlapping intervals:</strong>
+                        </div>
+                        <div class="row">
+                            @foreach (var interval in overlappingIntervals)
+                            {
+                                <div class="col-md-2 mb-2">
+                                    <span class="badge" style="background-color: @interval.Color; color: white; font-size: 0.9rem;">
+                                        [@interval.Start, @interval.End]
+                                    </span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5><i class="fas fa-list"></i> Operation Log</h5>
+                </div>
+                <div class="card-body">
+                    <div style="height: 200px; overflow-y: auto;">
+                        @foreach (var operation in TreeService.Tree.OperationLog.TakeLast(50).Reverse())
+                        {
+                            <div class="mb-1">
+                                <small class="text-muted">@DateTime.Now.ToString("HH:mm:ss")</small>
+                                <span class="ms-2">@operation</span>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private int newStart = 15;
+    private int newEnd = 25;
+    private int searchStart = 10;
+    private int searchEnd = 20;
+    private bool isAutoAdding = false;
+    private bool isSearching = false;
+    private List<Interval> overlappingIntervals = new();
+    private Interval? currentSearchInterval;
+
+    protected override void OnInitialized()
+    {
+        TreeService.StateChanged += OnStateChanged;
+    }
+
+    private void OnStateChanged()
+    {
+        InvokeAsync(StateHasChanged);
+    }
+
+    private void AddInterval()
+    {
+        if (newStart < newEnd)
+        {
+            TreeService.AddInterval(newStart, newEnd);
+            // Auto-increment for next interval
+            newStart = newEnd + 2;
+            newEnd = newStart + 10;
+        }
+    }
+
+    private void StartAutoAdd()
+    {
+        isAutoAdding = true;
+        TreeService.StartAutoAdd(1500); // Add interval every 1.5 seconds
+    }
+
+    private void StopAutoAdd()
+    {
+        isAutoAdding = false;
+        TreeService.StopAutoAdd();
+    }
+
+    private void ClearTree()
+    {
+        TreeService.Clear();
+        overlappingIntervals.Clear();
+        currentSearchInterval = null;
+        isSearching = false;
+    }
+
+    private void SearchOverlapping()
+    {
+        if (!isSearching)
+        {
+            isSearching = true;
+        }
+        else
+        {
+            if (searchStart < searchEnd)
+            {
+                currentSearchInterval = new Interval(searchStart, searchEnd);
+                overlappingIntervals = TreeService.SearchOverlapping(searchStart, searchEnd);
+                isSearching = false;
+            }
+        }
+    }
+
+    private void CancelSearch()
+    {
+        isSearching = false;
+        overlappingIntervals.Clear();
+        currentSearchInterval = null;
+    }
+
+    public void Dispose()
+    {
+        TreeService.StateChanged -= OnStateChanged;
+    }
+}

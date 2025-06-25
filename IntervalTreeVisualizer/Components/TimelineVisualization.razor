@@ -1,0 +1,126 @@
+@using IntervalTreeVisualizer.Models
+@using IntervalTreeVisualizer.Services
+
+<div class="timeline-container">
+    <svg width="@Width" height="@Height" class="timeline-svg">
+        @* Render time axis *@
+        <line x1="50" y1="@(Height - 50)" x2="@(Width - 50)" y2="@(Height - 50)" 
+              stroke="#2c3e50" stroke-width="2" />
+        
+        @* Render time markers *@
+        @for (int i = 0; i <= MaxTime; i += 10)
+        {
+            var x = 50 + (i * (Width - 100) / MaxTime);
+            <line x1="@x" y1="@(Height - 55)" x2="@x" y2="@(Height - 45)" 
+                  stroke="#2c3e50" stroke-width="1" />
+            @(CreateSvgText(x, Height - 30, "middle", "axis-text", i.ToString()))
+        }
+
+        @* Render intervals *@
+        @{
+            var intervals = TreeService.Tree.GetAllNodes().Select(n => n.Interval).ToList();
+            var yOffset = 30;
+            var rowHeight = 25;
+        }
+        
+        @for (int i = 0; i < intervals.Count; i++)
+        {
+            var interval = intervals[i];
+            var x1 = 50 + (interval.Start * (Width - 100) / MaxTime);
+            var x2 = 50 + (interval.End * (Width - 100) / MaxTime);
+            var y = yOffset + (i % MaxRows) * rowHeight;
+            var width = x2 - x1;
+            
+            <rect x="@x1" y="@y" width="@width" height="15"
+                  fill="@interval.Color" stroke="#2c3e50" stroke-width="1"
+                  class="interval-rect" />
+            
+            @(CreateSvgText(x1 + width/2, y + 10, "middle", "interval-text", $"[{interval.Start}, {interval.End}]"))
+        }
+        
+        @* Render search interval if provided *@
+        @if (SearchInterval != null)
+        {
+            var searchX1 = 50 + (SearchInterval.Start * (Width - 100) / MaxTime);
+            var searchX2 = 50 + (SearchInterval.End * (Width - 100) / MaxTime);
+            var searchWidth = searchX2 - searchX1;
+            
+            <rect x="@searchX1" y="10" width="@searchWidth" height="15"
+                  fill="none" stroke="#e74c3c" stroke-width="3" stroke-dasharray="5,5"
+                  class="search-interval" />
+            
+            @(CreateSvgText(searchX1 + searchWidth/2, 8, "middle", "search-text", $"Search: [{SearchInterval.Start}, {SearchInterval.End}]"))
+        }
+    </svg>
+</div>
+
+@code {
+    [Parameter] public IntervalTreeService TreeService { get; set; } = default!;
+    [Parameter] public Interval? SearchInterval { get; set; }
+    [Parameter] public int Width { get; set; } = 800;
+    [Parameter] public int Height { get; set; } = 400;
+    [Parameter] public int MaxTime { get; set; } = 100;
+    [Parameter] public int MaxRows { get; set; } = 12;
+
+    private MarkupString CreateSvgText(double x, double y, string textAnchor, string cssClass, string textContent)
+    {
+        return new MarkupString($@"<text x=""{x}"" y=""{y}"" text-anchor=""{textAnchor}"" class=""{cssClass}"">{textContent}</text>");
+    }
+}
+
+<style>
+    .timeline-container {
+        border: 2px solid #bdc3c7;
+        border-radius: 8px;
+        background-color: #ecf0f1;
+        margin-top: 20px;
+        overflow: auto;
+    }
+
+    .timeline-svg {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .interval-rect {
+        opacity: 0.8;
+        cursor: pointer;
+        transition: opacity 0.3s ease;
+    }
+
+    .interval-rect:hover {
+        opacity: 1;
+        stroke-width: 2px;
+    }
+
+    .interval-text {
+        font-family: 'Courier New', monospace;
+        font-size: 10px;
+        font-weight: bold;
+        fill: white;
+        pointer-events: none;
+    }
+
+    .axis-text {
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        fill: #2c3e50;
+    }
+
+    .search-interval {
+        animation: pulse 1s infinite;
+    }
+
+    .search-text {
+        font-family: 'Courier New', monospace;
+        font-size: 10px;
+        font-weight: bold;
+        fill: #e74c3c;
+    }
+
+    @@keyframes pulse {
+        0% { opacity: 1; }
+        50% { opacity: 0.5; }
+        100% { opacity: 1; }
+    }
+</style>

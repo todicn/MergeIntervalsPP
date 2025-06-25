@@ -1,0 +1,96 @@
+@using IntervalTreeVisualizer.Models
+@using IntervalTreeVisualizer.Services
+
+<div class="tree-container">
+    <svg width="@Width" height="@Height" class="tree-svg">
+        @if (TreeService.Tree.Root != null)
+        {
+            @RenderTreeNode(TreeService.Tree.Root, Width / 2, 50, Width / 4, 0)
+        }
+    </svg>
+</div>
+
+@code {
+    [Parameter] public IntervalTreeService TreeService { get; set; } = default!;
+    [Parameter] public int Width { get; set; } = 800;
+    [Parameter] public int Height { get; set; } = 600;
+
+    private const int NodeRadius = 25;
+    private const int LevelHeight = 80;
+
+    private RenderFragment RenderTreeNode(IntervalTreeNode node, double x, double y, double offset, int level)
+    {
+        return @<g>
+            @* Render connections to children first (so they appear behind nodes) *@
+            @if (node.Left != null)
+            {
+                var leftX = x - offset;
+                var leftY = y + LevelHeight;
+                <line x1="@x" y1="@y" x2="@leftX" y2="@leftY" 
+                      stroke="#95a5a6" stroke-width="2" />
+                @RenderTreeNode(node.Left, leftX, leftY, offset / 2, level + 1)
+            }
+            
+            @if (node.Right != null)
+            {
+                var rightX = x + offset;
+                var rightY = y + LevelHeight;
+                <line x1="@x" y1="@y" x2="@rightX" y2="@rightY" 
+                      stroke="#95a5a6" stroke-width="2" />
+                @RenderTreeNode(node.Right, rightX, rightY, offset / 2, level + 1)
+            }
+
+            @* Render the node *@
+            <circle cx="@x" cy="@y" r="@NodeRadius"
+                    fill="@node.Interval.Color" 
+                    stroke="@(node.IsHighlighted ? "#f39c12" : "#2c3e50")"
+                    stroke-width="@(node.IsHighlighted ? 3 : 2)"
+                    class="tree-node" />
+            
+            @* Render interval text *@
+            <text x="@x" y="@(y - 5)" text-anchor="middle" 
+                  class="node-text">[@node.Interval.Start, @node.Interval.End]</text>
+            <text x="@x" y="@(y + 5)" text-anchor="middle" 
+                  class="node-text-small">max: @node.MaxEnd</text>
+        </g>;
+    }
+}
+
+<style>
+    .tree-container {
+        border: 2px solid #bdc3c7;
+        border-radius: 8px;
+        background-color: #ecf0f1;
+        overflow: auto;
+    }
+
+    .tree-svg {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .tree-node {
+        cursor: pointer;
+        transition: stroke-width 0.3s ease;
+    }
+
+    .tree-node:hover {
+        stroke-width: 3px;
+        stroke: #f39c12;
+    }
+
+    .node-text {
+        font-family: 'Courier New', monospace;
+        font-size: 11px;
+        font-weight: bold;
+        fill: white;
+        pointer-events: none;
+    }
+
+    .node-text-small {
+        font-family: 'Courier New', monospace;
+        font-size: 9px;
+        fill: white;
+        pointer-events: none;
+    }
+</style>

@@ -1,0 +1,78 @@
+﻿@page "/"
+
+<PageTitle>Interval Tree Visualizer</PageTitle>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="text-center mb-5">
+                <h1 class="display-4 mb-4">
+                    <i class="fas fa-tree text-success"></i>
+                    Interval Tree Visualizer
+                </h1>
+                <p class="lead">
+                    An interactive visualization of interval tree data structures and their operations.
+                </p>
+            </div>
+
+            <div class="card shadow">
+                <div class="card-body p-4">
+                    <h3 class="card-title mb-3">
+                        <i class="fas fa-info-circle text-info"></i>
+                        What is an Interval Tree?
+                    </h3>
+                    <p class="mb-3">
+                        An interval tree is a tree data structure that holds intervals and allows efficient querying 
+                        for all intervals that overlap with any given interval or point. It's particularly useful in 
+                        computational geometry, scheduling, and bioinformatics.
+                    </p>
+                    
+                    <h5 class="mb-2">Key Features:</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check text-success me-2"></i>AVL-balanced binary search tree</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Efficient interval insertion and search</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Real-time visualization of tree structure</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Interactive timeline view</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Overlap search functionality</li>
+                    </ul>
+
+                    <div class="text-center mt-4">
+                        <a href="/intervals" class="btn btn-primary btn-lg">
+                            <i class="fas fa-rocket me-2"></i>
+                            Launch Visualizer
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-play text-success"></i>
+                                Auto-Add Mode
+                            </h5>
+                            <p class="card-text">
+                                Watch intervals being added automatically to see how the tree grows and balances itself.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-search text-primary"></i>
+                                Search Operations
+                            </h5>
+                            <p class="card-text">
+                                Find all intervals that overlap with a given range and see the search process visualized.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
