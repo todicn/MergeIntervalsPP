@@ -182,7 +182,7 @@ jobs:
         tar -czf ../MergeIntervalsPP-osx-x64.tar.gz osx-x64/
 
     - name: Upload release assets
-      uses: softprops/action-gh-release@v1
+      uses: softprops/action-gh-release@v2
       with:
         files: |
           MergeIntervalsPP-win-x64.zip
