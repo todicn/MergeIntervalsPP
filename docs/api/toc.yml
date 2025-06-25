@@ -1,0 +1,19 @@
+### YamlMime:TableOfContent
+items:
+- uid: MergeIntervalsPP
+  name: MergeIntervalsPP
+  type: Namespace
+  items:
+  - uid: MergeIntervalsPP.Interval
+    name: Interval
+    type: Class
+  - uid: MergeIntervalsPP.IntervalMerger
+    name: IntervalMerger
+    type: Class
+  - uid: MergeIntervalsPP.IntervalTreeNode
+    name: IntervalTreeNode
+    type: Class
+  - uid: MergeIntervalsPP.Program
+    name: Program
+    type: Class
+memberLayout: SamePage

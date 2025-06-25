@@ -1,0 +1,704 @@
+### YamlMime:ManagedReference
+items:
+- uid: MergeIntervalsPP.IntervalMerger
+  commentId: T:MergeIntervalsPP.IntervalMerger
+  id: IntervalMerger
+  parent: MergeIntervalsPP
+  children:
+  - MergeIntervalsPP.IntervalMerger.GetTotalCoverage(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  - MergeIntervalsPP.IntervalMerger.HasOverlappingIntervals(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  - MergeIntervalsPP.IntervalMerger.MergeIntervals(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  - MergeIntervalsPP.IntervalMerger.MergeIntervalsOptimized(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  langs:
+  - csharp
+  - vb
+  name: IntervalMerger
+  nameWithType: IntervalMerger
+  fullName: MergeIntervalsPP.IntervalMerger
+  type: Class
+  source:
+    remote:
+      path: MergeIntervalsPP/IntervalMerger.cs
+      branch: cursor/create-xml-and-dotfx-documentation-0b30
+      repo: https://github.com/todicn/MergeIntervalsPP
+    id: IntervalMerger
+    path: ../MergeIntervalsPP/IntervalMerger.cs
+    startLine: 13
+  assemblies:
+  - MergeIntervalsPP
+  namespace: MergeIntervalsPP
+  summary: Provides functionality to merge overlapping intervals.
+  remarks: >-
+    This class contains algorithms to efficiently merge overlapping intervals
+
+    and can be used for scheduling, time management, or range consolidation tasks.
+  example: []
+  syntax:
+    content: public class IntervalMerger
+    content.vb: Public Class IntervalMerger
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: MergeIntervalsPP.IntervalMerger.MergeIntervals(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  commentId: M:MergeIntervalsPP.IntervalMerger.MergeIntervals(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  id: MergeIntervals(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  parent: MergeIntervalsPP.IntervalMerger
+  langs:
+  - csharp
+  - vb
+  name: MergeIntervals(IEnumerable<Interval>)
+  nameWithType: IntervalMerger.MergeIntervals(IEnumerable<Interval>)
+  fullName: MergeIntervalsPP.IntervalMerger.MergeIntervals(System.Collections.Generic.IEnumerable<MergeIntervalsPP.Interval>)
+  type: Method
+  source:
+    remote:
+      path: MergeIntervalsPP/IntervalMerger.cs
+      branch: cursor/create-xml-and-dotfx-documentation-0b30
+      repo: https://github.com/todicn/MergeIntervalsPP
+    id: MergeIntervals
+    path: ../MergeIntervalsPP/IntervalMerger.cs
+    startLine: 38
+  assemblies:
+  - MergeIntervalsPP
+  namespace: MergeIntervalsPP
+  summary: Merges overlapping intervals from a collection of intervals.
+  remarks: >-
+    The algorithm sorts intervals by start time and then merges overlapping ones.
+
+    Time complexity: O(n log n) where n is the number of intervals.
+
+    Space complexity: O(n) for the result list.
+  example:
+  - >-
+    <pre><code class="lang-csharp">var intervals = new List&lt;Interval&gt;
+
+    {
+        new Interval(1, 3),
+        new Interval(2, 6),
+        new Interval(8, 10)
+    };
+
+    var merged = IntervalMerger.MergeIntervals(intervals);
+
+    // Result: [1, 6], [8, 10]</code></pre>
+  syntax:
+    content: public static List<Interval> MergeIntervals(IEnumerable<Interval> intervals)
+    parameters:
+    - id: intervals
+      type: System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval}
+      description: The collection of intervals to merge.
+    return:
+      type: System.Collections.Generic.List{MergeIntervalsPP.Interval}
+      description: A new list containing the merged intervals.
+    content.vb: Public Shared Function MergeIntervals(intervals As IEnumerable(Of Interval)) As List(Of Interval)
+  overload: MergeIntervalsPP.IntervalMerger.MergeIntervals*
+  exceptions:
+  - type: System.ArgumentNullException
+    commentId: T:System.ArgumentNullException
+    description: Thrown when intervals is null.
+  nameWithType.vb: IntervalMerger.MergeIntervals(IEnumerable(Of Interval))
+  fullName.vb: MergeIntervalsPP.IntervalMerger.MergeIntervals(System.Collections.Generic.IEnumerable(Of MergeIntervalsPP.Interval))
+  name.vb: MergeIntervals(IEnumerable(Of Interval))
+- uid: MergeIntervalsPP.IntervalMerger.MergeIntervalsOptimized(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  commentId: M:MergeIntervalsPP.IntervalMerger.MergeIntervalsOptimized(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  id: MergeIntervalsOptimized(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  parent: MergeIntervalsPP.IntervalMerger
+  langs:
+  - csharp
+  - vb
+  name: MergeIntervalsOptimized(IEnumerable<Interval>)
+  nameWithType: IntervalMerger.MergeIntervalsOptimized(IEnumerable<Interval>)
+  fullName: MergeIntervalsPP.IntervalMerger.MergeIntervalsOptimized(System.Collections.Generic.IEnumerable<MergeIntervalsPP.Interval>)
+  type: Method
+  source:
+    remote:
+      path: MergeIntervalsPP/IntervalMerger.cs
+      branch: cursor/create-xml-and-dotfx-documentation-0b30
+      repo: https://github.com/todicn/MergeIntervalsPP
+    id: MergeIntervalsOptimized
+    path: ../MergeIntervalsPP/IntervalMerger.cs
+    startLine: 87
+  assemblies:
+  - MergeIntervalsPP
+  namespace: MergeIntervalsPP
+  summary: Merges overlapping intervals using an optimized approach with early termination.
+  remarks: >-
+    This method provides an alternative implementation that may perform better
+
+    on certain datasets by using early termination strategies.
+  example: []
+  syntax:
+    content: public static List<Interval> MergeIntervalsOptimized(IEnumerable<Interval> intervals)
+    parameters:
+    - id: intervals
+      type: System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval}
+      description: The collection of intervals to merge.
+    return:
+      type: System.Collections.Generic.List{MergeIntervalsPP.Interval}
+      description: A new list containing the merged intervals.
+    content.vb: Public Shared Function MergeIntervalsOptimized(intervals As IEnumerable(Of Interval)) As List(Of Interval)
+  overload: MergeIntervalsPP.IntervalMerger.MergeIntervalsOptimized*
+  exceptions:
+  - type: System.ArgumentNullException
+    commentId: T:System.ArgumentNullException
+    description: Thrown when intervals is null.
+  nameWithType.vb: IntervalMerger.MergeIntervalsOptimized(IEnumerable(Of Interval))
+  fullName.vb: MergeIntervalsPP.IntervalMerger.MergeIntervalsOptimized(System.Collections.Generic.IEnumerable(Of MergeIntervalsPP.Interval))
+  name.vb: MergeIntervalsOptimized(IEnumerable(Of Interval))
+- uid: MergeIntervalsPP.IntervalMerger.HasOverlappingIntervals(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  commentId: M:MergeIntervalsPP.IntervalMerger.HasOverlappingIntervals(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  id: HasOverlappingIntervals(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  parent: MergeIntervalsPP.IntervalMerger
+  langs:
+  - csharp
+  - vb
+  name: HasOverlappingIntervals(IEnumerable<Interval>)
+  nameWithType: IntervalMerger.HasOverlappingIntervals(IEnumerable<Interval>)
+  fullName: MergeIntervalsPP.IntervalMerger.HasOverlappingIntervals(System.Collections.Generic.IEnumerable<MergeIntervalsPP.Interval>)
+  type: Method
+  source:
+    remote:
+      path: MergeIntervalsPP/IntervalMerger.cs
+      branch: cursor/create-xml-and-dotfx-documentation-0b30
+      repo: https://github.com/todicn/MergeIntervalsPP
+    id: HasOverlappingIntervals
+    path: ../MergeIntervalsPP/IntervalMerger.cs
+    startLine: 137
+  assemblies:
+  - MergeIntervalsPP
+  namespace: MergeIntervalsPP
+  summary: Checks if any intervals in the collection overlap.
+  example: []
+  syntax:
+    content: public static bool HasOverlappingIntervals(IEnumerable<Interval> intervals)
+    parameters:
+    - id: intervals
+      type: System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval}
+      description: The collection of intervals to check.
+    return:
+      type: System.Boolean
+      description: True if any intervals overlap; otherwise, false.
+    content.vb: Public Shared Function HasOverlappingIntervals(intervals As IEnumerable(Of Interval)) As Boolean
+  overload: MergeIntervalsPP.IntervalMerger.HasOverlappingIntervals*
+  exceptions:
+  - type: System.ArgumentNullException
+    commentId: T:System.ArgumentNullException
+    description: Thrown when intervals is null.
+  nameWithType.vb: IntervalMerger.HasOverlappingIntervals(IEnumerable(Of Interval))
+  fullName.vb: MergeIntervalsPP.IntervalMerger.HasOverlappingIntervals(System.Collections.Generic.IEnumerable(Of MergeIntervalsPP.Interval))
+  name.vb: HasOverlappingIntervals(IEnumerable(Of Interval))
+- uid: MergeIntervalsPP.IntervalMerger.GetTotalCoverage(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  commentId: M:MergeIntervalsPP.IntervalMerger.GetTotalCoverage(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  id: GetTotalCoverage(System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval})
+  parent: MergeIntervalsPP.IntervalMerger
+  langs:
+  - csharp
+  - vb
+  name: GetTotalCoverage(IEnumerable<Interval>)
+  nameWithType: IntervalMerger.GetTotalCoverage(IEnumerable<Interval>)
+  fullName: MergeIntervalsPP.IntervalMerger.GetTotalCoverage(System.Collections.Generic.IEnumerable<MergeIntervalsPP.Interval>)
+  type: Method
+  source:
+    remote:
+      path: MergeIntervalsPP/IntervalMerger.cs
+      branch: cursor/create-xml-and-dotfx-documentation-0b30
+      repo: https://github.com/todicn/MergeIntervalsPP
+    id: GetTotalCoverage
+    path: ../MergeIntervalsPP/IntervalMerger.cs
+    startLine: 167
+  assemblies:
+  - MergeIntervalsPP
+  namespace: MergeIntervalsPP
+  summary: Gets the total coverage span of all intervals after merging.
+  example: []
+  syntax:
+    content: public static int GetTotalCoverage(IEnumerable<Interval> intervals)
+    parameters:
+    - id: intervals
+      type: System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval}
+      description: The collection of intervals.
+    return:
+      type: System.Int32
+      description: The total span covered by all intervals.
+    content.vb: Public Shared Function GetTotalCoverage(intervals As IEnumerable(Of Interval)) As Integer
+  overload: MergeIntervalsPP.IntervalMerger.GetTotalCoverage*
+  exceptions:
+  - type: System.ArgumentNullException
+    commentId: T:System.ArgumentNullException
+    description: Thrown when intervals is null.
+  - type: System.InvalidOperationException
+    commentId: T:System.InvalidOperationException
+    description: Thrown when intervals collection is empty.
+  nameWithType.vb: IntervalMerger.GetTotalCoverage(IEnumerable(Of Interval))
+  fullName.vb: MergeIntervalsPP.IntervalMerger.GetTotalCoverage(System.Collections.Generic.IEnumerable(Of MergeIntervalsPP.Interval))
+  name.vb: GetTotalCoverage(IEnumerable(Of Interval))
+references:
+- uid: MergeIntervalsPP
+  commentId: N:MergeIntervalsPP
+  href: MergeIntervalsPP.html
+  name: MergeIntervalsPP
+  nameWithType: MergeIntervalsPP
+  fullName: MergeIntervalsPP
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.ArgumentNullException
+  commentId: T:System.ArgumentNullException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.argumentnullexception
+  name: ArgumentNullException
+  nameWithType: ArgumentNullException
+  fullName: System.ArgumentNullException
+- uid: MergeIntervalsPP.IntervalMerger.MergeIntervals*
+  commentId: Overload:MergeIntervalsPP.IntervalMerger.MergeIntervals
+  href: MergeIntervalsPP.IntervalMerger.html#MergeIntervalsPP_IntervalMerger_MergeIntervals_System_Collections_Generic_IEnumerable_MergeIntervalsPP_Interval__
+  name: MergeIntervals
+  nameWithType: IntervalMerger.MergeIntervals
+  fullName: MergeIntervalsPP.IntervalMerger.MergeIntervals
+- uid: System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval}
+  commentId: T:System.Collections.Generic.IEnumerable{MergeIntervalsPP.Interval}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<Interval>
+  nameWithType: IEnumerable<Interval>
+  fullName: System.Collections.Generic.IEnumerable<MergeIntervalsPP.Interval>
+  nameWithType.vb: IEnumerable(Of Interval)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of MergeIntervalsPP.Interval)
+  name.vb: IEnumerable(Of Interval)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: MergeIntervalsPP.Interval
+    name: Interval
+    href: MergeIntervalsPP.Interval.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MergeIntervalsPP.Interval
+    name: Interval
+    href: MergeIntervalsPP.Interval.html
+  - name: )
+- uid: System.Collections.Generic.List{MergeIntervalsPP.Interval}
+  commentId: T:System.Collections.Generic.List{MergeIntervalsPP.Interval}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<Interval>
+  nameWithType: List<Interval>
+  fullName: System.Collections.Generic.List<MergeIntervalsPP.Interval>
+  nameWithType.vb: List(Of Interval)
+  fullName.vb: System.Collections.Generic.List(Of MergeIntervalsPP.Interval)
+  name.vb: List(Of Interval)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: MergeIntervalsPP.Interval
+    name: Interval
+    href: MergeIntervalsPP.Interval.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MergeIntervalsPP.Interval
+    name: Interval
+    href: MergeIntervalsPP.Interval.html
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MergeIntervalsPP.IntervalMerger.MergeIntervalsOptimized*
+  commentId: Overload:MergeIntervalsPP.IntervalMerger.MergeIntervalsOptimized
+  href: MergeIntervalsPP.IntervalMerger.html#MergeIntervalsPP_IntervalMerger_MergeIntervalsOptimized_System_Collections_Generic_IEnumerable_MergeIntervalsPP_Interval__
+  name: MergeIntervalsOptimized
+  nameWithType: IntervalMerger.MergeIntervalsOptimized
+  fullName: MergeIntervalsPP.IntervalMerger.MergeIntervalsOptimized
+- uid: MergeIntervalsPP.IntervalMerger.HasOverlappingIntervals*
+  commentId: Overload:MergeIntervalsPP.IntervalMerger.HasOverlappingIntervals
+  href: MergeIntervalsPP.IntervalMerger.html#MergeIntervalsPP_IntervalMerger_HasOverlappingIntervals_System_Collections_Generic_IEnumerable_MergeIntervalsPP_Interval__
+  name: HasOverlappingIntervals
+  nameWithType: IntervalMerger.HasOverlappingIntervals
+  fullName: MergeIntervalsPP.IntervalMerger.HasOverlappingIntervals
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.InvalidOperationException
+  commentId: T:System.InvalidOperationException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.invalidoperationexception
+  name: InvalidOperationException
+  nameWithType: InvalidOperationException
+  fullName: System.InvalidOperationException
+- uid: MergeIntervalsPP.IntervalMerger.GetTotalCoverage*
+  commentId: Overload:MergeIntervalsPP.IntervalMerger.GetTotalCoverage
+  href: MergeIntervalsPP.IntervalMerger.html#MergeIntervalsPP_IntervalMerger_GetTotalCoverage_System_Collections_Generic_IEnumerable_MergeIntervalsPP_Interval__
+  name: GetTotalCoverage
+  nameWithType: IntervalMerger.GetTotalCoverage
+  fullName: MergeIntervalsPP.IntervalMerger.GetTotalCoverage
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer

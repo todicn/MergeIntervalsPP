@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+
+  <head>
+    <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <title>Class IntervalTreeNode | MergeIntervalsPP Documentation </title>
+      <meta name="viewport" content="width=device-width">
+      <meta name="title" content="Class IntervalTreeNode | MergeIntervalsPP Documentation ">
+    
+    <meta name="description" content="Represents a node in an interval tree data structure.">
+      <link rel="shortcut icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../styles/docfx.vendor.min.css">
+      <link rel="stylesheet" href="../styles/docfx.css">
+      <link rel="stylesheet" href="../styles/main.css">
+      <meta property="docfx:navrel" content="../toc.html">
+      <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+
+              <a class="navbar-brand" href="../index.html">
+                <img id="logo" class="svg" src="../logo.svg" alt="MergeIntervalsPP">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="MergeIntervalsPP.IntervalTreeNode">
+
+
+
+  <h1 id="MergeIntervalsPP_IntervalTreeNode" data-uid="MergeIntervalsPP.IntervalTreeNode" class="text-break">Class IntervalTreeNode</h1>
+  <div class="markdown level0 summary"><p>Represents a node in an interval tree data structure.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+    <div class="level1"><span class="xref">IntervalTreeNode</span></div>
+  </div>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+  </div>
+  <h6><strong>Namespace</strong>: <a class="xref" href="MergeIntervalsPP.html">MergeIntervalsPP</a></h6>
+  <h6><strong>Assembly</strong>: MergeIntervalsPP.dll</h6>
+  <h5 id="MergeIntervalsPP_IntervalTreeNode_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class IntervalTreeNode</code></pre>
+  </div>
+  <h5 id="MergeIntervalsPP_IntervalTreeNode_remarks"><strong>Remarks</strong></h5>
+  <div class="markdown level0 remarks"><p>An interval tree is a specialized binary search tree that allows for efficient
+querying of intervals. Each node stores an interval and maintains information
+about the maximum endpoint in its subtree.</p>
+</div>
+  <h3 id="constructors">Constructors
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode__ctor_MergeIntervalsPP_Interval_.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.%23ctor(MergeIntervalsPP.Interval)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L45">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode__ctor_" data-uid="MergeIntervalsPP.IntervalTreeNode.#ctor*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode__ctor_MergeIntervalsPP_Interval_" data-uid="MergeIntervalsPP.IntervalTreeNode.#ctor(MergeIntervalsPP.Interval)">IntervalTreeNode(Interval)</h4>
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="MergeIntervalsPP.IntervalTreeNode.html">IntervalTreeNode</a> class.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IntervalTreeNode(Interval interval)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MergeIntervalsPP.Interval.html">Interval</a></td>
+        <td><span class="parametername">interval</span></td>
+        <td><p>The interval to store in this node.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></td>
+        <td><p>Thrown when interval is null.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="properties">Properties
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_Interval.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.Interval%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L20">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_Interval_" data-uid="MergeIntervalsPP.IntervalTreeNode.Interval*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_Interval" data-uid="MergeIntervalsPP.IntervalTreeNode.Interval">Interval</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the interval stored in this node.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Interval Interval { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MergeIntervalsPP.Interval.html">Interval</a></td>
+        <td><p>The interval associated with this node.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_Left.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.Left%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L32">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_Left_" data-uid="MergeIntervalsPP.IntervalTreeNode.Left*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_Left" data-uid="MergeIntervalsPP.IntervalTreeNode.Left">Left</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the left child node.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IntervalTreeNode? Left { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MergeIntervalsPP.IntervalTreeNode.html">IntervalTreeNode</a></td>
+        <td><p>The left child of this node, or null if no left child exists.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_MaxEnd.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.MaxEnd%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L26">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_MaxEnd_" data-uid="MergeIntervalsPP.IntervalTreeNode.MaxEnd*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_MaxEnd" data-uid="MergeIntervalsPP.IntervalTreeNode.MaxEnd">MaxEnd</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the maximum endpoint of all intervals in this subtree.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MaxEnd { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></td>
+        <td><p>The maximum end value in the subtree rooted at this node.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_Right.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.Right%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L38">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_Right_" data-uid="MergeIntervalsPP.IntervalTreeNode.Right*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_Right" data-uid="MergeIntervalsPP.IntervalTreeNode.Right">Right</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the right child node.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IntervalTreeNode? Right { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MergeIntervalsPP.IntervalTreeNode.html">IntervalTreeNode</a></td>
+        <td><p>The right child of this node, or null if no right child exists.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_GetHeight.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.GetHeight%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L197">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_GetHeight_" data-uid="MergeIntervalsPP.IntervalTreeNode.GetHeight*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_GetHeight" data-uid="MergeIntervalsPP.IntervalTreeNode.GetHeight">GetHeight()</h4>
+  <div class="markdown level1 summary"><p>Gets the height of the subtree rooted at this node.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetHeight()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></td>
+        <td><p>The height of the subtree.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_InOrderTraversal.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.InOrderTraversal%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L175">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_InOrderTraversal_" data-uid="MergeIntervalsPP.IntervalTreeNode.InOrderTraversal*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_InOrderTraversal" data-uid="MergeIntervalsPP.IntervalTreeNode.InOrderTraversal">InOrderTraversal()</h4>
+  <div class="markdown level1 summary"><p>Performs an in-order traversal of the interval tree.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;Interval&gt; InOrderTraversal()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="MergeIntervalsPP.Interval.html">Interval</a>&gt;</td>
+        <td><p>A list of intervals in sorted order by start time.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_Insert_MergeIntervalsPP_Interval_.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.Insert(MergeIntervalsPP.Interval)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L125">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_Insert_" data-uid="MergeIntervalsPP.IntervalTreeNode.Insert*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_Insert_MergeIntervalsPP_Interval_" data-uid="MergeIntervalsPP.IntervalTreeNode.Insert(MergeIntervalsPP.Interval)">Insert(Interval)</h4>
+  <div class="markdown level1 summary"><p>Inserts a new interval into the interval tree.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IntervalTreeNode Insert(Interval newInterval)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MergeIntervalsPP.Interval.html">Interval</a></td>
+        <td><span class="parametername">newInterval</span></td>
+        <td><p>The interval to insert.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MergeIntervalsPP.IntervalTreeNode.html">IntervalTreeNode</a></td>
+        <td><p>The root of the tree after insertion.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></td>
+        <td><p>Thrown when newInterval is null.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_SearchOverlapping_MergeIntervalsPP_Interval_.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.SearchOverlapping(MergeIntervalsPP.Interval)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L81">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_SearchOverlapping_" data-uid="MergeIntervalsPP.IntervalTreeNode.SearchOverlapping*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_SearchOverlapping_MergeIntervalsPP_Interval_" data-uid="MergeIntervalsPP.IntervalTreeNode.SearchOverlapping(MergeIntervalsPP.Interval)">SearchOverlapping(Interval)</h4>
+  <div class="markdown level1 summary"><p>Searches for intervals that overlap with the given interval.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;Interval&gt; SearchOverlapping(Interval searchInterval)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MergeIntervalsPP.Interval.html">Interval</a></td>
+        <td><span class="parametername">searchInterval</span></td>
+        <td><p>The interval to search for overlaps.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="MergeIntervalsPP.Interval.html">Interval</a>&gt;</td>
+        <td><p>A list of overlapping intervals.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></td>
+        <td><p>Thrown when searchInterval is null.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_ToString.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.ToString%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L208">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_ToString_" data-uid="MergeIntervalsPP.IntervalTreeNode.ToString*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_ToString" data-uid="MergeIntervalsPP.IntervalTreeNode.ToString">ToString()</h4>
+  <div class="markdown level1 summary"><p>Returns a string representation of the node.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string ToString()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td><p>A string describing the node's interval and MaxEnd value.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a></div>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode_UpdateMaxEnd.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode.UpdateMaxEnd%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L60">View Source</a>
+  </span>
+  <a id="MergeIntervalsPP_IntervalTreeNode_UpdateMaxEnd_" data-uid="MergeIntervalsPP.IntervalTreeNode.UpdateMaxEnd*"></a>
+  <h4 id="MergeIntervalsPP_IntervalTreeNode_UpdateMaxEnd" data-uid="MergeIntervalsPP.IntervalTreeNode.UpdateMaxEnd">UpdateMaxEnd()</h4>
+  <div class="markdown level1 summary"><p>Updates the MaxEnd value based on the current node and its children.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateMaxEnd()</code></pre>
+  </div>
+  <h5 id="MergeIntervalsPP_IntervalTreeNode_UpdateMaxEnd_remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>This method should be called after any structural changes to maintain
+the interval tree invariant.</p>
+</div>
+
+</article>
+          </div>
+
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                  <li>
+                    <a href="https://github.com/todicn/MergeIntervalsPP/new/cursor/create-xml-and-dotfx-documentation-0b30/apiSpec/new?filename=MergeIntervalsPP_IntervalTreeNode.md&amp;value=---%0Auid%3A%20MergeIntervalsPP.IntervalTreeNode%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A" class="contribution-link">Edit this page</a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/todicn/MergeIntervalsPP/blob/cursor/create-xml-and-dotfx-documentation-0b30/MergeIntervalsPP/IntervalTreeNode.cs/#L14" class="contribution-link">View Source</a>
+                  </li>
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In this article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Back to top</a>
+            </span>
+      
+      <span>Generated by <strong>DocFX</strong></span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="text/javascript" src="../styles/docfx.vendor.min.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

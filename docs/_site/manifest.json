@@ -1,0 +1,158 @@
+{
+  "source_base_path": "/workspace/docs",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MergeIntervalsPP.Interval.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MergeIntervalsPP.Interval.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MergeIntervalsPP.Interval",
+      "Summary": "<p sourcefile=\"api/MergeIntervalsPP.Interval.yml\" sourcestartlinenumber=\"1\">Represents an interval with start and end points.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MergeIntervalsPP.IntervalMerger.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MergeIntervalsPP.IntervalMerger.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MergeIntervalsPP.IntervalMerger",
+      "Summary": "<p sourcefile=\"api/MergeIntervalsPP.IntervalMerger.yml\" sourcestartlinenumber=\"1\">Provides functionality to merge overlapping intervals.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MergeIntervalsPP.IntervalTreeNode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MergeIntervalsPP.IntervalTreeNode.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MergeIntervalsPP.IntervalTreeNode",
+      "Summary": "<p sourcefile=\"api/MergeIntervalsPP.IntervalTreeNode.yml\" sourcestartlinenumber=\"1\">Represents a node in an interval tree data structure.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MergeIntervalsPP.Program.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MergeIntervalsPP.Program.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MergeIntervalsPP.Program",
+      "Summary": "<p sourcefile=\"api/MergeIntervalsPP.Program.yml\" sourcestartlinenumber=\"1\">The main entry point for the MergeIntervalsPP application.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MergeIntervalsPP.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MergeIntervalsPP.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MergeIntervalsPP",
+      "Summary": null
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "api/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "api/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/interval-algorithms.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/interval-algorithms.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "articles/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "articles/toc.html"
+        },
+        ".json": {
+          "relative_path": "articles/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+### YamlMime:ManagedReference
+items:
+- uid: MergeIntervalsPP
+  commentId: N:MergeIntervalsPP
+  id: MergeIntervalsPP
+  children:
+  - MergeIntervalsPP.Interval
+  - MergeIntervalsPP.IntervalMerger
+  - MergeIntervalsPP.IntervalTreeNode
+  - MergeIntervalsPP.Program
+  langs:
+  - csharp
+  - vb
+  name: MergeIntervalsPP
+  nameWithType: MergeIntervalsPP
+  fullName: MergeIntervalsPP
+  type: Namespace
+  assemblies:
+  - MergeIntervalsPP
+references:
+- uid: MergeIntervalsPP.Interval
+  commentId: T:MergeIntervalsPP.Interval
+  parent: MergeIntervalsPP
+  href: MergeIntervalsPP.Interval.html
+  name: Interval
+  nameWithType: Interval
+  fullName: MergeIntervalsPP.Interval
+- uid: MergeIntervalsPP.IntervalMerger
+  commentId: T:MergeIntervalsPP.IntervalMerger
+  href: MergeIntervalsPP.IntervalMerger.html
+  name: IntervalMerger
+  nameWithType: IntervalMerger
+  fullName: MergeIntervalsPP.IntervalMerger
+- uid: MergeIntervalsPP.IntervalTreeNode
+  commentId: T:MergeIntervalsPP.IntervalTreeNode
+  parent: MergeIntervalsPP
+  href: MergeIntervalsPP.IntervalTreeNode.html
+  name: IntervalTreeNode
+  nameWithType: IntervalTreeNode
+  fullName: MergeIntervalsPP.IntervalTreeNode
+- uid: MergeIntervalsPP.Program
+  commentId: T:MergeIntervalsPP.Program
+  href: MergeIntervalsPP.Program.html
+  name: Program
+  nameWithType: Program
+  fullName: MergeIntervalsPP.Program
+- uid: MergeIntervalsPP
+  commentId: N:MergeIntervalsPP
+  href: MergeIntervalsPP.html
+  name: MergeIntervalsPP
+  nameWithType: MergeIntervalsPP
+  fullName: MergeIntervalsPP
